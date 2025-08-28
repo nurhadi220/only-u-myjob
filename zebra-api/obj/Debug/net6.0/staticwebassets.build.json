@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ptGTooTOuXhjyHaK/jpSUz4DDZzUQTkCRKBE0dzP3As=",
+  "Source": "zebra-api",
+  "BasePath": "_content/zebra-api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
